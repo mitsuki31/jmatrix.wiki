@@ -5,7 +5,7 @@ Here's what you'll learn:
     - [Build using Make](#make-build)
         + [Activating Verbose Output](#verbose-manual)
     - [Build using Maven](#maven-build)
-<!-- - [How to Use with `jar` file?](#jar-usage)-->
+- [How to Use the `jar` file?](#jar-usage)
 
 ---
 
@@ -72,7 +72,7 @@ git clone https://github.com/mitsuki31/jmatrix.git
 > :bulb: **Tips:**
 > You can do `VERBOSE=` to deactivate it, without using `export` and `value` anymore.  
 > It because you have already export `VERBOSE` variable when you activate it, and `Make`  
-> only check status of `VERBOSE` variable when it's equivalent to `true`.
+> only check status of `VERBOSE` variable when it's equivalents to `true`.
 
 ---
 
@@ -86,5 +86,65 @@ git clone https://github.com/mitsuki31/jmatrix.git
 2. Packaging and archiving all class files to `jar` file
     ```bash|cmd
     mvn package
+    ```
+
+## <a name="jar-usage"></a> How to Use the `jar` files?
+
+It's very simple, the only need to do is:  
+- Compile the Program
+    ```bash
+    javac -cp <jar_file> MyProgram.java
+    ```
+    > Use `-cp` or `-classpath` switch to tell `javac` to compile the program with specific path to class files or `jar` file.
+- Run the Program
+    ```bash
+    java -cp <jar_file>:. MyProgram
+    ```
+    > Use colon `:` after `jar` file name to tell `java` to include specific directory when searching for class files.  
+    > In the above code, the included directory is `.` *(current directory)*.
+<br>
+
+Example:
+- Create some program
+    > For example, the `MyProgram.java` is located in `test/` directory.  
+    > But your current directory is in parent directory of `test/` directory, also with the `jar` file.<br>
+
+    ```java
+    package test;
+
+    import com.mitsuki.jmatrix.Matrix;
+
+    public class MyProgram
+    {
+        public static void main(String[] args) {
+            double[][] a = { {6, 7}, {1, 9}, {8, 0} };
+
+            Matrix m = new Matrix(a);
+            m.display();
+        }
+    }
+    ```
+
+- Compile the program
+    ```bash
+    javac -cp jmatrix.jar MyProgram.java
+    ```
+- Run the program
+    ```bash
+    java -cp jmatrix.jar:test/ MyProgram
+    ```
+
+    Or if you have declared `package test;` in `MyProgram.java`.  
+    > In code above the `package test;` has been declared, so the correct way is using code below to run the program.
+    ```bash
+    java -cp jmatrix.jar:. test.MyProgram
+    ```
+    <br>
+    
+    The program would print this output:
+    ```
+    [   [6.0, 7.0]
+        [1.0, 9.0]
+        [8.0, 0.0]   ]
     ```
 

@@ -3,12 +3,12 @@
 Here you can see all documentations about JMatrix, how to build the project, usage, and more.
 
 ## **Table of Contents**
-- Home
-- [Getting Started](./Getting%20Started.md)
+- [Home](./Home)
+- [Getting Started](./Getting%20Started)
     - [List of `Make` Commands](./Getting%20Started#make-cmd-list)
-    - [Build the Project](./Getting%20Started.md#build-project)
-        * [Build using Makefile](./Getting%20Started.md#make-build)
-        * [Build using Maven](./Getting%20Started.md#maven-build)
+    - [Build the Project](./Getting%20Started#build-project)
+        * [Build using Makefile](./Getting%20Started#make-build)
+        * [Build using Maven](./Getting%20Started#maven-build)
 
 ## About JMatrix
 

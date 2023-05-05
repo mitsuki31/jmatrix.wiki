@@ -1,0 +1,66 @@
+If you're new to JMatrix, this section will help you get up and running quickly.  
+Here's what you'll learn:
+- [List of `Make` Commands](#make-cmd-list)
+- [Build the Project](#build-project)
+    - [Build using Make](#make-build)
+    - [Build using Maven](#maven-build)
+<!-- - [How to Use with `jar` file?](#jar-usage)-->
+
+---
+
+# <a name="make-cmd-list"></a> List of `Make` Commands
+
+|        Command       |    Description    |
+|----------------------|-------------------|
+|        `make`        | Print the help message and list commands of `make`. |
+|    `make compile`    | Compile all the source files of JMatrix. |
+|    `make package`    | Create `jar` file from generated class files. |
+|     `make usage`     | Print the tree representing example usages for build the project. |
+| `make check-verbose` | Check whether the verbose status is `ACTIVE` or `DEACTIVE`. |
+|     `make clean`     | Delete `target/` directory recursively. |
+|   `make cleanbin`    | Only delete the `target/classes/` directory recursively. |
+<br>
+
+
+For list of `Maven` commands, please refer to [this website](https://maven.apache.org/guides/getting-started/index.html).
+
+---
+
+# <a name="build-project"></a> Build the Project
+
+Before build the project, the first thing that need to do is clone the repository.
+```bash|cmd
+git clone https://github.com/mitsuki31/jmatrix.git
+```
+
+## <a name="make-build"></a> Build using Make
+
+1. Compile all the source files
+    ```bash|cmd
+    make compile
+    ```
+    > All the source files is located in `src/main/java/` directory.  
+    > The generated class files would be in `target/classes/` directory.
+2. Packaging and archiving all class files to `jar` file
+    ```bash|cmd
+    make package
+    ```
+    > Generated `jar` file would be in `target/` directory.
+3. Clear all class files (Optional)
+    ```bash|cmd
+    make cleanbin
+    ```
+    > This option is only clear `target/classes/` recursively.  
+    > And does not touch the generated `jar` file neither other directories.
+# 
+## <a name="maven-build"></a> Build using Maven
+
+1. Compile all the source files
+    ```bash|cmd
+    mvn compile
+    ```
+2. Packaging and archiving all class files to `jar` file
+    ```bash|cmd
+    mvn package
+    ```
+

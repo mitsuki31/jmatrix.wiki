@@ -3,6 +3,7 @@ Here's what you'll learn:
 - [List of `Make` Commands](#make-cmd-list)
 - [Build the Project](#build-project)
     - [Build using Make](#make-build)
+        + [Activating Verbose Output](#verbose-manual)
     - [Build using Maven](#maven-build)
 <!-- - [How to Use with `jar` file?](#jar-usage)-->
 
@@ -16,7 +17,7 @@ Here's what you'll learn:
 |    `make compile`    | Compile all the source files of JMatrix. |
 |    `make package`    | Create `jar` file from generated class files. |
 |     `make usage`     | Print the tree representing example usages for build the project. |
-| `make check-verbose` | Check whether the verbose status is `ACTIVE` or `DEACTIVE`. |
+| `make check-verbose` | Check whether the verbose status is `ACTIVED` or `DEACTIVED`. |
 |     `make clean`     | Delete `target/` directory recursively. |
 |   `make cleanbin`    | Only delete the `target/classes/` directory recursively. |
 <br>
@@ -52,7 +53,30 @@ git clone https://github.com/mitsuki31/jmatrix.git
     ```
     > This option is only clear `target/classes/` recursively.  
     > And does not touch the generated `jar` file neither other directories.
-# 
+
+
+### <a name="verbose-manual"></a> Activating Verbose Output
+
+- Activate
+    ```bash
+    export VERBOSE=true
+    ```
+
+- Deactivate
+    ```bash
+    export VERBOSE=false
+    ```
+> For Windows user, it may not work on `Powershell` neither `Command Prompt`, try using [GNU Windows](https://sourceforge.net/projects/mingw/).  
+> Default value is `false` or deactivated.  
+>
+> :bulb: **Tips:**
+> You can do `VERBOSE=` to deactivate it, without using `export` and `value` anymore.  
+> It because you have already export `VERBOSE` variable when you activate it, and `Make`  
+> only check status of `VERBOSE` variable when it's equivalent to `true`.
+
+---
+
+
 ## <a name="maven-build"></a> Build using Maven
 
 1. Compile all the source files

@@ -3,9 +3,9 @@
 Here you can see all documentations about JMatrix, how to build the project, usage, and more.
 
 ## **Table of Contents**
-- <a name="intro"></a> [Introduction](#intro)
-- Getting Started
-    - Build the Project
+- [Introduction](./Introduction.md)
+- [Getting Started](./Getting%20Started.md)
+    - [Build the Project](./Build%20the%20Project)
         * Using Makefile
         * Activating Verbose Output
         * Using Maven

@@ -1,6 +1,6 @@
 If you're new to JMatrix, this section will help you get up and running quickly.  
 Here's what you'll learn:
-- [List of `Make` Commands](#make-cmd-list)
+- [List of Make Commands](#make-cmd-list)
 - [Build the Project](#build-project)
     - [Build using Make](#make-build)
         + [Activating Verbose Output](#verbose-manual)
@@ -9,7 +9,7 @@ Here's what you'll learn:
 
 ---
 
-# <a name="make-cmd-list"></a> List of `Make` Commands
+# <a name="make-cmd-list"></a> List of Make Commands
 
 |        Command       |    Description    |
 |----------------------|-------------------|
@@ -17,13 +17,13 @@ Here's what you'll learn:
 |    `make compile`    | Compile all the source files of JMatrix. |
 |    `make package`    | Create `jar` file from generated class files. |
 |     `make usage`     | Print the tree representing example usages for build the project. |
-| `make check-verbose` | Check whether the verbose status is `ACTIVED` or `DEACTIVED`. |
+| `make check-verbose` | Check whether the verbose status is `ACTIVATED` or `DEACTIVATED`. |
 |     `make clean`     | Delete `target/` directory recursively. |
 |   `make cleanbin`    | Only delete the `target/classes/` directory recursively. |
 <br>
 
 
-For list of `Maven` commands, please refer to [this website](https://maven.apache.org/guides/getting-started/index.html).
+For list of Maven commands, please refer to [this website](https://maven.apache.org/guides/getting-started/index.html).
 
 ---
 
@@ -37,18 +37,18 @@ git clone https://github.com/mitsuki31/jmatrix.git
 ## <a name="make-build"></a> Build using Make
 
 1. Compile all the source files
-    ```bash|cmd
+    ```bash
     make compile
     ```
     > All the source files is located in `src/main/java/` directory.  
     > The generated class files would be in `target/classes/` directory.
 2. Packaging and archiving all class files to `jar` file
-    ```bash|cmd
+    ```bash
     make package
     ```
     > Generated `jar` file would be in `target/` directory.
 3. Clear all class files (Optional)
-    ```bash|cmd
+    ```bash
     make cleanbin
     ```
     > This option is only clear `target/classes/` recursively.  
@@ -66,13 +66,13 @@ git clone https://github.com/mitsuki31/jmatrix.git
     ```bash
     export VERBOSE=false
     ```
-> For Windows user, it may not work on `Powershell` neither `Command Prompt`, try using [GNU Windows](https://sourceforge.net/projects/mingw/).  
+> For Windows user, it may not work on [Powershell][pwsh-wiki] neither [Command Prompt][cmd-wiki] , try using [GNU Windows][gnu_win-wiki].  
 > Default value is `false` or deactivated.  
 >
 > :bulb: **Tips:**
 > You can do `VERBOSE=` to deactivate it, without using `export` and `value` anymore.  
 > It because you have already export `VERBOSE` variable when you activate it, and `Make`  
-> only check status of `VERBOSE` variable when it's equivalents to `true`.
+> only checks status of `VERBOSE` variable when it's equivalents to `true`.
 
 ---
 
@@ -108,6 +108,12 @@ Example:
 - Create some program
     > For example, the `MyProgram.java` is located in `test/` directory.  
     > But your current directory is in parent directory of `test/` directory, also with the `jar` file.<br>
+    > ```
+    > .
+    > ├── test
+    > │     └── MyProgram.java
+    > └── jmatrix.jar
+    > ```
 
     ```java
     package test;
@@ -127,7 +133,7 @@ Example:
 
 - Compile the program
     ```bash
-    javac -cp jmatrix.jar MyProgram.java
+    javac -cp jmatrix.jar test/MyProgram.java
     ```
 - Run the program
     ```bash
@@ -147,4 +153,23 @@ Example:
         [1.0, 9.0]
         [8.0, 0.0]   ]
     ```
+
+---
+
+For more details information, please check the official website:
+- [GNU Make][make]
+- [Maven][maven]
+
+
+
+<!-- OTHER LINKS -->
+[maven]: https://maven.apache.org/
+[make]: https://www.gnu.org/software/make/
+
+<!-- WIKIPEDIA LINKS -->
+[pwsh-wiki]: https://en.m.wikipedia.org/wiki/PowerShell#
+
+[cmd-wiki]: https://en.m.wikipedia.org/wiki/Cmd.exe#
+
+[gnu_win-wiki]: https://sourceforge.net/projects/mingw/
 

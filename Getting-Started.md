@@ -88,7 +88,7 @@ git clone https://github.com/mitsuki31/jmatrix.git
     mvn package
     ```
 
-## <a name="jar-usage"></a> How to Use the `jar` files?
+## <a name="jar-usage"></a> How to Use the `jar` file?
 
 It's very simple, the only need to do is:  
 - Compile the Program

@@ -66,7 +66,7 @@ git clone https://github.com/mitsuki31/jmatrix.git
     ```bash
     export VERBOSE=false
     ```
-> For Windows user, it may not work on [Powershell][pwsh-wiki] neither [Command Prompt][cmd-wiki] , try using [GNU Windows][gnu_win-wiki].  
+> For Windows user, it may not work on [Powershell][pwsh-wiki] neither [Command Prompt][cmd-wiki] , try using [GNU Windows][gnu_win].  
 > Default value is `false` or deactivated.  
 >
 > :bulb: **Tips:**
@@ -101,7 +101,14 @@ It's very simple, the only need to do is:
     java -cp <jar_file>:. MyProgram
     ```
     > Use colon `:` after `jar` file name to tell `java` to include specific directory when searching for class files.  
-    > In the above code, the included directory is `.` *(current directory)*.
+    > In the above code, the included directory is `.` *(current directory)*.  
+    > :grey_exclamation: **Note:** For Windows use `;` instead `:` (colon), and enclosed it with double quotes.
+    >
+    > <p>For example:</p>
+    >
+    > ```pwsh
+    > java -cp "<jar_file>;." MyProgram
+    > ```
 <br>
 
 Example:
@@ -136,15 +143,27 @@ Example:
     javac -cp jmatrix.jar test/MyProgram.java
     ```
 - Run the program
-    ```bash
-    java -cp jmatrix.jar:test/ MyProgram
-    ```
+    * Linux/Unix
+        ```bash
+        java -cp jmatrix.jar:test/ MyProgram
+        ```
+
+    * Windows
+        ```pwsh
+        java -cp "jmatrix.jar;test\" MyProgram
+        ```
 
     Or if you have declared `package test;` in `MyProgram.java`.  
     > In code above the `package test;` has been declared, so the correct way is using code below to run the program.
-    ```bash
-    java -cp jmatrix.jar:. test.MyProgram
-    ```
+    * Linux/Unix
+        ```bash
+        java -cp jmatrix.jar:. test.MyProgram
+        ```
+ 
+    * Windows
+        ```pwsh
+        java -cp "jmatrix.jar;." test.MyProgram
+        ```
     <br>
     
     The program would print this output:
@@ -165,11 +184,10 @@ For more details information, please check the official website:
 <!-- OTHER LINKS -->
 [maven]: https://maven.apache.org/
 [make]: https://www.gnu.org/software/make/
+[gnu_win]: https://sourceforge.net/projects/mingw/
 
 <!-- WIKIPEDIA LINKS -->
 [pwsh-wiki]: https://en.m.wikipedia.org/wiki/PowerShell#
 
 [cmd-wiki]: https://en.m.wikipedia.org/wiki/Cmd.exe#
-
-[gnu_win-wiki]: https://sourceforge.net/projects/mingw/
 

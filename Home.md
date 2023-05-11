@@ -11,6 +11,13 @@ Here you can see all documentations about JMatrix, how to build the project, usa
             + [Activating Verbose Output](./Getting%20Started#verbose-manual)
         * [Build using Maven](./Getting%20Started#maven-build)
         * [How to Use `jar` file?](./Getting%20Started#jar-usage)
+- [About Matrix](./About%20Matrix)
+    - [What is Matrix](./About%20Matrix#what-matrix)
+        * [Row Matrix](./About%20Matrix#matrix-row)
+            + [Properties of Row Matrix](./About%20Matrix#prop-of-row-matrix)
+        * [Column Matrix](./About%20Matrix#matrix-column)
+            + [Properties of Column Matrix](./About%20Matrix#prop-of-column-matrix)
+        * [Order of Matrix](./About%20Matrix#matrix-order)
 
 ## About JMatrix
 

@@ -87,6 +87,10 @@ git clone https://github.com/mitsuki31/jmatrix.git
     ```bash|cmd
     mvn package
     ```
+3. Install as Maven local repository (Optional)
+    ```bash|cmd
+    mvn install
+    ```
 
 ## <a name="jar-usage"></a> How to Use the `jar` file?
 

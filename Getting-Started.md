@@ -102,7 +102,7 @@ It's very simple, the only need to do is:
     ```
     > Use colon `:` after `jar` file name to tell `java` to include specific directory when searching for class files.  
     > In the above code, the included directory is `.` *(current directory)*.  
-    > :grey_exclamation: **Note:** For Windows use `;` instead `:` (colon), and enclosed it with double quotes.
+    > :grey_exclamation: **Note:** For Windows use semicolon `;` instead, and enclosed it with double quotes.
     >
     > <p>For example:</p>
     >

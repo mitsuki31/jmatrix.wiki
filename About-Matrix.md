@@ -1,3 +1,5 @@
+# <a name="what-matrix"></a> **What is Matrix?**
+
 **Matrix** is a rectangular arrangement of numbers that are arranged in [rows](#matrix-row) and [columns](#matrix-column) enclosed by brackets `( )` or square brackets `[ ]`.  
 Numbers arranged in a matrix are called matrix elements.
 

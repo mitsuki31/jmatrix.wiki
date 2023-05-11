@@ -22,7 +22,7 @@ Numbers arranged in a matrix are called matrix elements.
 [m, ... n] → Row m
 ```
 
-### Properties of Row Matrix
+### <a name="prop-row-matrix"></a> Properties of Row Matrix
 
 - A row matrix has numerous [columns](#matrix-column).
 - A row matrix is also a rectangular matrix.
@@ -55,7 +55,7 @@ Col 1   Col 3     Total columns = 4
 Col 1   Col 3
 ```
 
-### Properties of Column Matrix
+### <a name="prop-column-matrix"></a> Properties of Column Matrix
 
 - A column matrix has a numerous [rows](#matrix-row).
 - A column matrix is also a rectangular matrix.

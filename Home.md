@@ -14,9 +14,9 @@ Here you can see all documentations about JMatrix, how to build the project, usa
 - [About Matrix](./About%20Matrix)
     - [What is Matrix](./About%20Matrix#what-matrix)
         * [Row Matrix](./About%20Matrix#matrix-row)
-            + [Properties of Row Matrix](./About%20Matrix#prop-of-row-matrix)
+            + [Properties of Row Matrix](./About%20Matrix#prop-row-matrix)
         * [Column Matrix](./About%20Matrix#matrix-column)
-            + [Properties of Column Matrix](./About%20Matrix#prop-of-column-matrix)
+            + [Properties of Column Matrix](./About%20Matrix#prop-column-matrix)
         * [Order of Matrix](./About%20Matrix#matrix-order)
 
 ## About JMatrix

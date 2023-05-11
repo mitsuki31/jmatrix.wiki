@@ -74,4 +74,4 @@ The order of a matrix denotes the arrangement of elements as number of [rows](#m
 M = [1, 6, 9, 0, 1]
     [3, 0, 2, 4, 7]
 ```
-Matrix above can be written <code>M<sub>25</sub></code>. It's because **M** matrix has 2 [rows](#matrix-row) and 5 [columns](#matrix-column).
+Matrix above can be written <code>M<sub>25</sub></code>. It's because **M** matrix has 2 rows and 5 columns.

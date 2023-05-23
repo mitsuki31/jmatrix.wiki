@@ -18,12 +18,12 @@ Here you can see all documentations about JMatrix, how to build the project, usa
         * [Column Matrix](./About%20Matrix#matrix-column)
             + [Properties of Column Matrix](./About%20Matrix#prop-column-matrix)
         * [Order of Matrix](./About%20Matrix#matrix-order)
-    - [Matrix Operations](#matrix-operations)
-        * [Addition](#matrix-add)
-        * [Subtraction](#matrix-sub)
-        * [Multiplication](#matrix-mult)
-            + [Multiplication by a scalar](#mult-scalar)
-            + [Multiplication of two matrices](#mult-matrices)
+    - [Matrix Operations](./About%20Matrix#matrix-operations)
+        * [Addition](./About%20Matrix#matrix-add)
+        * [Subtraction](./About%20Matrix#matrix-sub)
+        * [Multiplication](./About%20Matrix#matrix-mult)
+            + [Multiplication by a scalar](./About%20Matrix#mult-scalar)
+            + [Multiplication of two matrices](./About%20Matrix#mult-matrices)
 
 ## About JMatrix
 

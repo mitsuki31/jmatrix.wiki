@@ -1,7 +1,7 @@
 # <a name="what-matrix"></a> **What is Matrix?**
 
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics), a matrix is a [rectangular](https://en.wikipedia.org/wiki/Rectangle) [array](https://en.wikipedia.org/wiki/Array_variable) or table of numbers, arranged in rows and columns, and enclosed by brackets `( )` or square brackets `[ ]`, which is used to represent a [mathematical object](https://en.wikipedia.org/wiki/Mathematical_object) or a property of such an object. Numbers arranged in a matrix are called matrix **elements** or **entries**.  
-Matrices are usually symbolized using upper-case letters, while the corresponding lower-case letters, with two subscript indices.  
+Matrices are usually symbolized using upper-case letters, while the corresponding lower-case letters, with two subscript indices. Matrices are widely used in various fields, including mathematics, computer science, physics, and engineering, to represent and manipulate data.  
 > `A` is to represent the matrix itself.  
 > <code>a<sub>11</sub></code> or <code>a<sub>1,1</sub></code> to represent the entries.
 
@@ -80,8 +80,54 @@ Matrix above can be written <code>M<sub>25</sub></code>. It's because **M** matr
 
 # <a name="matrix-operations"></a> **Matrix Operations**
 
-Matrix operations include the arithmetic operations of addition, subtraction, multiplication of matrices. Also, we can find the transpose and inverse of a matrix, which can also be included as operations on matrices. The matrix operations help in combining two or more matrices into a single matrix.
+Matrix operations include the arithmetic operations of addition, subtraction, multiplication of matrices. Also, we can find the transpose and inverse of a matrix, which can also be included as operations on matrices. The matrix operations help in combining two or more matrices into a single matrix.  
+The arithmetic operations of addition, subtraction, multiplication can also be performed on matrices.
 
 ## <a name="matrix-add"></a> Addition
 
+To add two matrices, they must have the same dimensions (the same number of [rows](#matrix-row) and [columns](#matrix-column)).
+The addition is performed by adding the corresponding elements of the matrices.
 
+**Example:**
+```
+[1, 2]     [5, 6]     [6, 8]
+[3, 4]  +  [7, 8]  =  [10, 12]
+```
+
+## <a name="matrix-sub"></a> Subtraction
+
+Similar to [addition](#matrix-add), two matrices can be subtracted if they have the same dimensions.
+Subtraction is performed by subtracting the corresponding elements of the matrices.
+
+**Example:**
+```
+[1, 2]     [5, 6]     [-4, -4]
+[3, 4]  -  [7, 8]  =  [-4, -4]
+```
+
+## <a name="matrix-mult"></a> Multiplication
+
+In terms of the numbers of matrices involved, there are two main types of matrix multiplication:
+
+### <a name="mult-scalar"></a> Multiplication by a scalar
+
+This type involves multiplying each element of matrix by a scalar (a single number).
+It is a simple operation that scales the entire matrix by the scalar value. The resulting matrix has the same dimensions as the original matrix.
+
+**Example:**
+```
+[1, 2]           [2, 4]
+[3, 4]  *  2  =  [6, 8]
+```
+
+### <a name="mult-matrices"></a> Multiplication of two matrices
+
+This type involves multiplying two matrices together. It is more complex operation that combines the [rows](#matrix-row) of the first matrix with the [columns](#matrix-column) of the second matrix. The resulting matrix has dimensions (`m x p`), where `m` is the number of [rows](#matrix-row) in the first matrix and `p` is the number of [columns](#matrix-column) in the second matrix. The number of [columns](#matrix-column) in the first matrix must be equal to the number of [columns](#matrix-column) in the second matrix.
+
+**Example:**
+```
+[1, 2]     [3, 4]     [1*3+2*7, 1*4+2*8]     [17, 20] 
+[5, 6]  *  [7, 8]  =  [5*3+6*7, 5*4+6*8]  =  [57, 68]
+```
+
+Please note the matrix multiplication is not commutative, which means the order of multiplication matters. That is, for matrices `A` and `B`, it is not true that `A * B` is always equal to `B * A`. It is important to note that there are special cases where `A * B` can be equal to `B * A`. One such case is when `A` and `B` are square matrices of the same size and they commute, which means that `A * B = B * A`. 

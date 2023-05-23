@@ -34,6 +34,8 @@ Before build the project, the first thing that need to do is clone the repositor
 git clone https://github.com/mitsuki31/jmatrix.git
 ```
 
+You can also check the latest release [here](https://github.com/mitsuki31/jmatrix/releases).
+
 ## <a name="make-build"></a> Build using Make
 
 1. Compile all the source files
@@ -66,13 +68,13 @@ git clone https://github.com/mitsuki31/jmatrix.git
     ```bash
     export VERBOSE=false
     ```
-> For Windows user, it may not work on [Powershell][pwsh-wiki] neither [Command Prompt][cmd-wiki] , try using [GNU Windows][gnu_win].  
+> For Windows user, it may not work on [Powershell][pwsh-wiki] neither [Command Prompt][cmd-wiki] , try using [Git Bash][git_bash].  
 > Default value is `false` or deactivated.  
 >
 > :bulb: **Tips:**
 > You can do `VERBOSE=` to deactivate it, without using `export` and `value` anymore.  
 > It because you have already export `VERBOSE` variable when you activate it, and `Make`  
-> only checks status of `VERBOSE` variable when it's equivalents to `true`.
+> only checks value of `VERBOSE` variable when it's equivalents to `true`.
 
 ---
 
@@ -182,13 +184,14 @@ Example:
 For more details information, please check the official website:
 - [GNU Make][make]
 - [Maven][maven]
+- [Git Bash][git_bash]
 
 
 
 <!-- OTHER LINKS -->
 [maven]: https://maven.apache.org/
 [make]: https://www.gnu.org/software/make/
-[gnu_win]: https://sourceforge.net/projects/mingw/
+[git_bash]: https://git-scm.com/
 
 <!-- WIKIPEDIA LINKS -->
 [pwsh-wiki]: https://en.m.wikipedia.org/wiki/PowerShell#

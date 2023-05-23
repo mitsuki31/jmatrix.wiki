@@ -1,7 +1,9 @@
 # <a name="what-matrix"></a> **What is Matrix?**
 
-**Matrix** is a rectangular arrangement of numbers that are arranged in [rows](#matrix-row) and [columns](#matrix-column) enclosed by brackets `( )` or square brackets `[ ]`.  
-Numbers arranged in a matrix are called matrix elements.
+In [mathematics](https://en.wikipedia.org/wiki/Mathematics), a matrix is a [rectangular](https://en.wikipedia.org/wiki/Rectangle) [array](https://en.wikipedia.org/wiki/Array_variable) or table of numbers, arranged in rows and columns, and enclosed by brackets `( )` or square brackets `[ ]`, which is used to represent a [mathematical object](https://en.wikipedia.org/wiki/Mathematical_object) or a property of such an object. Numbers arranged in a matrix are called matrix **elements** or **entries**.  
+Matrices are usually symbolized using upper-case letters, while the corresponding lower-case letters, with two subscript indices.  
+> `A` is to represent the matrix itself.  
+> <code>a<sub>11</sub></code> or <code>a<sub>1,1</sub></code> to represent the entries.
 
 ## <a name="matrix-row"></a> **Row Matrix**  
 
@@ -75,3 +77,11 @@ M = [1, 6, 9, 0, 1]
     [3, 0, 2, 4, 7]
 ```
 Matrix above can be written <code>M<sub>25</sub></code>. It's because **M** matrix has 2 rows and 5 columns.
+
+# <a name="matrix-operations"></a> **Matrix Operations**
+
+Matrix operations include the arithmetic operations of addition, subtraction, multiplication of matrices. Also, we can find the transpose and inverse of a matrix, which can also be included as operations on matrices. The matrix operations help in combining two or more matrices into a single matrix.
+
+## <a name="matrix-add"></a> Addition
+
+

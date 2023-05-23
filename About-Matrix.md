@@ -122,7 +122,7 @@ It is a simple operation that scales the entire matrix by the scalar value. The 
 
 ### <a name="mult-matrices"></a> Multiplication of two matrices
 
-This type involves multiplying two matrices together. It is more complex operation that combines the [rows](#matrix-row) of the first matrix with the [columns](#matrix-column) of the second matrix. The resulting matrix has dimensions (`m x p`), where `m` is the number of [rows](#matrix-row) in the first matrix and `p` is the number of [columns](#matrix-column) in the second matrix. The number of [columns](#matrix-column) in the first matrix must be equal to the number of [columns](#matrix-column) in the second matrix.
+This type involves multiplying two matrices together. It is more complex operation that combines the [rows](#matrix-row) of the first matrix with the [columns](#matrix-column) of the second matrix. The resulting matrix has dimensions (`m x p`), where `m` is the number of [rows](#matrix-row) in the first matrix and `p` is the number of [columns](#matrix-column) in the second matrix. The number of [columns](#matrix-column) in the first matrix must be equal to the number of [rows](#matrix-row) in the second matrix.
 
 **Example:**
 ```

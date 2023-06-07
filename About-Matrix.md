@@ -130,4 +130,19 @@ This type involves multiplying two matrices together. It is more complex operati
 [5, 6]  *  [7, 8]  =  [5*3+6*7, 5*4+6*8]  =  [57, 68]
 ```
 
-Please note the matrix multiplication is not commutative, which means the order of multiplication matters. That is, for matrices `A` and `B`, it is not true that `A * B` is always equal to `B * A`. It is important to note that there are special cases where `A * B` can be equal to `B * A`. One such case is when `A` and `B` are square matrices of the same size and they commute, which means that `A * B = B * A`. 
+Please note the matrix multiplication is not commutative, which means the order of multiplication matters. That is, for matrices `A` and `B`, it is not true that `A x B` is always equal to `B x A`. It is important to note that there are special cases where `A x B` can be equal to `B x A`. One such case is when `A` and `B` are square matrices of the same size and they commute, which means that `A x B = B x A`. 
+
+
+## <a name="transpose-matrix"></a> Transposition
+
+The transpose of a matrix is obtained by changing the [rows](#matrix-row) into [columns](#matrix-column) and [columns](#matrix-column) into [rows](#matrix-row) for a given matrix. Which means it switches [row](#matrix-row) and [column](#matrix-column) indices of the matrix by producing another matrix, and the transposed matrix is often denoted by **A**<sup>T</sup>, **A**<sup>t</sup>, or **A**<sup>tr</sup>. The transpose of a matrix was introduced in 1858 by the British mathematician [**Arthur Cayley**](https://en.wikipedia.org/wiki/Arthur_Cayley).
+
+**Example:**
+<pre>
+A = [1, 4, 7]
+    [6, 8, 5]
+
+A<sup>T</sup> = [1, 6]
+     [4, 8]
+     [7, 5]
+</pre>

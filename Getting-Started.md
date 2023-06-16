@@ -23,7 +23,7 @@ Here's what you'll learn:
 <br>
 
 
-For list of Maven commands, please refer to [this website](https://maven.apache.org/guides/getting-started/index.html).
+For list of [Maven][maven] commands, please refer to [this website](https://maven.apache.org/guides/getting-started/index.html).
 
 ---
 
@@ -34,9 +34,14 @@ Before build the project, the first thing that need to do is clone the repositor
 git clone https://github.com/mitsuki31/jmatrix.git
 ```
 
-You can also check the latest release [here](https://github.com/mitsuki31/jmatrix/releases).
+You can also check the latest release [here](https://github.com/mitsuki31/jmatrix/releases/latest).
 
 ## <a name="make-build"></a> Build using Make
+
+```bash
+make [options] [...] [arguments]
+make [options] VERBOSE[=<bool>] INCLUDE-SRC[=<bool>]
+```
 
 1. Compile all the source files
     ```bash
@@ -59,22 +64,64 @@ You can also check the latest release [here](https://github.com/mitsuki31/jmatri
 
 ### <a name="verbose-manual"></a> Activating Verbose Output
 
+**Syntax:**  
+```bash
+export VERBOSE[=<boolean>] && make [rules] [...] [arguments]
+make [options] VERBOSE[=<bool>]
+```
+
 - Activate
-    ```bash
-    export VERBOSE=true
-    ```
+
+    1. Use `export` keyword
+        ```bash
+        export VERBOSE=true
+        ```
+
+    2. Place it as arguments
+        ```bash
+        make [options] VERBOSE=true
+        ```
 
 - Deactivate
     ```bash
     export VERBOSE=false
+    VERBOSE=false
     ```
-> For Windows user, it may not work on [Powershell][pwsh-wiki] neither [Command Prompt][cmd-wiki] , try using [Git Bash][git_bash].  
-> Default value is `false` or deactivated.  
->
-> :bulb: **Tips:**
-> You can do `VERBOSE=` to deactivate it, without using `export` and `value` anymore.  
-> It because you have already export `VERBOSE` variable when you activate it, and `Make`  
-> only checks value of `VERBOSE` variable when it's equivalents to `true`.
+
+    > :bulb: **Tips:**
+    > You can do `VERBOSE=` to deactivate it, without using `export` and `value` anymore.  
+    > It because you have already export `VERBOSE` variable when you activate it, and `Make`  
+    > only checks value of `VERBOSE` variable when it's equivalents to `true`.
+
+### <a name="include-src_manual"></a> Include the Source Files
+
+**Syntax:**  
+```bash
+make [options] INCLUDE-SRC[=<bool>]
+```
+
+The option to include source files while packaging using `make` has been added on [#38](https://github.com/mitsuki31/jmatrix/pull/38).  
+It has only 1 way to activate, and doesn't have option to deactivate it.
+
+- Activate
+
+    ```bash
+    make [options] INCLUDE-SRC=true
+    ```
+    > Please note, this option only required by `package` rule, otherwise it just do nothing.  
+    > For example:  
+    > ```bash
+    > make compile package INCLUDE-SRC=true
+    > ```
+
+You can also combine the options and rules as long as you want, and as you doesn't put  
+the `clean`, `cleanbin`, or `package` rule when the program is uncompiled. For example:  
+```bash
+make compile package cleanbin check-verbose VERBOSE=true INCLUDE-SRC=true
+```
+
+> :warning: **Warning:** For Windows user, it may not works neither on [Powershell][pwsh-wiki] nor [Command Prompt][cmd-wiki], instead try using [Git Bash][git_bash].  
+> Default value of all options is `false` (deactivated).
 
 ---
 
@@ -93,6 +140,14 @@ You can also check the latest release [here](https://github.com/mitsuki31/jmatri
     ```bash|cmd
     mvn install
     ```
+
+### <a name="include-src_manual-maven"></a> Include the Source Files
+
+You can also include the source files on [Maven][maven] using `include-src` profile.
+
+```bash
+mvn package -P include-src
+```
 
 ## <a name="jar-usage"></a> How to Use the `jar` file?
 

@@ -4,7 +4,9 @@ Here's what you'll learn:
 - [Build the Project](#build-project)
     - [Build using Make](#make-build)
         + [Activating Verbose Output](#verbose-manual)
+        + [Include the Source Files](#include-src_manual)
     - [Build using Maven](#maven-build)
+        + [Include the Source Files](#include-src_manual-maven)
 - [How to Use the `jar` file?](#jar-usage)
 
 ---

@@ -68,7 +68,7 @@ make [options] VERBOSE[=<bool>] INCLUDE-SRC[=<bool>]
 
 **Syntax:**  
 ```bash
-export VERBOSE[=<boolean>] && make [rules] [...] [arguments]
+export VERBOSE[=<boolean>] && make [options] [...] [arguments]
 make [options] VERBOSE[=<bool>]
 ```
 

@@ -157,23 +157,24 @@ It's a simple operation that scales the entire matrix by the **scalar** value. T
 This type involves multiplying two matrices together. It is more complex operation that combines the [rows](#matrix-row) of the first matrix with the [columns](#matrix-column) of the second matrix. The resulting matrix has dimensions ($m \times p$), where $m$ is the number of [rows](#matrix-row) in the first matrix and $p$ is the number of [columns](#matrix-column) in the second matrix. The number of [columns](#matrix-column) in the first matrix must be equal to the number of [rows](#matrix-row) in the second matrix.
 
 ```math
+M =
  \begin{bmatrix}
    2 & -4 & 8 \\
    10 & 12 & -1 \\
    0 & -5 & -2 \\
    3 & 1 & 2
  \end{bmatrix}
-
- \times
-
+```
+```math
+N =
  \begin{bmatrix}
    8 & 7 & 5 & -2 \\
    12 & -9 & -2 & 0 \\
    2 & -5 & 6 & 3
  \end{bmatrix}
-
- =
-
+```
+```math
+M \times N =
  \begin{bmatrix}
    -16 & 10 & 66 & 20 \\
    222 & -33 & 20 & -23 \\

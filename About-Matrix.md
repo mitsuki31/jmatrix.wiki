@@ -2,27 +2,23 @@
 
 In [mathematics](https://en.wikipedia.org/wiki/Mathematics), a matrix is a [rectangular](https://en.wikipedia.org/wiki/Rectangle) [array](https://en.wikipedia.org/wiki/Array_variable) or table of numbers, arranged in rows and columns, and enclosed by brackets `( )` or square brackets `[ ]`, which is used to represent a [mathematical object](https://en.wikipedia.org/wiki/Mathematical_object) or a property of such an object. Numbers arranged in a matrix are called matrix **elements** or **entries**.  
 Matrices are usually symbolized using upper-case letters, while the corresponding lower-case letters, with two subscript indices. Matrices are widely used in various fields, including mathematics, computer science, physics, and engineering, to represent and manipulate data.  
-> `A` is to represent the matrix itself.  
-> <code>a<sub>11</sub></code> or <code>a<sub>1,1</sub></code> to represent the entries.
+> Uppercase letter ($A$, $M$) is to represent the matrix itself.  
+> Lowercase letter with subletters ($a_{m,n}$ or $a_{mn}$) is to represent the entries.
 
 ## <a name="matrix-row"></a> **Row Matrix**  
 
-**Row matrix** is arrangement of numbers (*elements*) that are arranged in a horizontally manner. A row matrix has only one row with multiple [columns](#matrix-column). The row matrix order is `1 x n`, and has `n` [columns](#matrix-column).  
+**Row matrix** is arrangement of numbers (*elements*) that are arranged in a horizontally manner. A row matrix has only one row with multiple [columns](#matrix-column).  
+The row matrix order is $1 × n$, and has $n$ [columns](#matrix-column).  
 
-**Example:**
-```
-[1] → Row 1
-[2] → Row 2
-[3] → Row 3
-[4] → Row 4     Total rows = 4
+```math
+ \begin{bmatrix}
+   a_{1,1} & \cdots & a_{1,n} \\
+   a_{2,1} & \cdots & a_{2,n} \\
+   \vdots & \ddots & \vdots  \\
+   a_{m,n} & \cdots & a_{m,n} 
+ \end{bmatrix}
 ```
 
-```
-[1, ... n] → Row 1
-[2, ... n] → Row 2
-[3, ... n] → Row 3
-[m, ... n] → Row m
-```
 
 ### <a name="prop-row-matrix"></a> Properties of Row Matrix
 
@@ -36,26 +32,16 @@ Matrices are usually symbolized using upper-case letters, while the correspondin
 
 ## <a name="matrix-column"></a> **Column Matrix**  
 
-**Column matrix** is an arrangement of numbers (*elements*) that are arranged in a vertically manner. A column matrix has only one column with multiple [rows](#matrix-row). The order of a column matrix is ​​`n x 1`, and it has `n` [rows](#matrix-row).  
+**Column matrix** is an arrangement of numbers (*elements*) that are arranged in a vertically manner. A column matrix has only one column with multiple [rows](#matrix-row). The order of a column is $m × 1$, and has $m$ [rows](#matrix-row).  
 
-**Example:**
-```
-  Col 2   Col 4
-     ↑       ↑
-[1,  2,  3,  4]
- ↓       ↓
-Col 1   Col 3     Total columns = 4
+```math
+ \begin{bmatrix}
+   a_{1,1} & a_{1,2} & a_{1,3} & \cdots & a_{m,n} \\
+   \vdots & \vdots & \vdots & \ddots & \vdots \\
+   a_{m,1} & a_{m,2} & a_{m,3} & \cdots & a_{m,n}
+ \end{bmatrix}
 ```
 
-```
-  Col 2     Col n
-     ↑       ↑
-[1,  2,  3,  n]
-[6,  2,  9,  n]
-[0, -1,  0,  n]
- ↓       ↓
-Col 1   Col 3
-```
 
 ### <a name="prop-column-matrix"></a> Properties of Column Matrix
 
@@ -69,14 +55,16 @@ Col 1   Col 3
 
 ## <a name="matrix-order"></a> **Order of Matrix**
 
-The order of a matrix denotes the arrangement of elements as number of [rows](#matrix-row) and [columns](#matrix-column) in a matrix. So, it's known as dimension of a matrix. If a matrix has `m` rows and `n` columns, then the matrix order is `m x n` (*also pronounced '`m` by `n`'*), which can be written <code>A<sub>mn</sub></code>.  
+The order of a matrix denotes the arrangement of elements as number of [rows](#matrix-row) and [columns](#matrix-column) in a matrix. So, it's known as dimension of a matrix. If a matrix has $m$ rows and $n$ columns, then the matrix order is $m × n$ (*also pronounced* $m$ by $n$), which can be written $A_{m,n}$.  
 
-**Example:**
+```math
+M =
+ \begin{bmatrix}
+   1 & 6 & 9 & 0 & 1 \\
+   3 & 0 & 2 & 4 & 7
+ \end{bmatrix}
 ```
-M = [1, 6, 9, 0, 1]
-    [3, 0, 2, 4, 7]
-```
-Matrix above can be written <code><b>M</b><sub>25</sub></code>. It's because **M** matrix has 2 rows and 5 columns.
+Matrix above can be written $M_{2,5}$. It's because $M$ matrix has 2 rows and 5 columns.
 
 # <a name="matrix-operations"></a> **Matrix Operations**
 

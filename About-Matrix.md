@@ -75,8 +75,7 @@ The **arithmetic operations** of addition, subtraction, multiplication can also 
 
 ## <a name="matrix-add"></a> Addition
 
-To add two matrices, they must have the same dimensions (the same number of [rows](#matrix-row) and [columns](#matrix-column)).  
-The **addition** is performed by adding the corresponding elements of the matrices.
+**Matrix addition** is an operation performed on two matrices with the same dimensions, where each corresponding element in the matrices is added together to form a new matrix. The resulting matrix will have the same dimensions as the original matrices.  
 
 <a name="prop-matrix-add"></a>**Properties of Matrix Addition:**
 
@@ -100,10 +99,17 @@ A + (B + C) \equiv (A + B) + C
 
 - <u>**Additive Identity**</u>  
   &nbsp; &nbsp; There is an identity element for every matrix of size $m \times n$. As a result, if $A$ is an order matrix of size $m$ by $n$,
-  then its additive identity will be a zero matrix of the same order, so that $A + O = A$ (where $O$ is an additive identity).
+  then its additive identity will be a zero matrix of the same order, so that...
+```math
+A + O = A
+```
+```math
+\mathsf{Where} \; O \rightarrow \mathsf{additive} \: \mathsf{identity.}
+```
 
 - <u>**Additive Inverse**</u>  
-  &nbsp; &nbsp; If $A$ is any matrix of order $m \times n$, then $B (= -A)$ of the same order will be $A$'s additive inverse, so that $A + B = O$.
+  &nbsp; &nbsp; If $A$ is any matrix of order $m \times n$, then $B (= -A)$
+  of the same order will be $A$'s additive inverse, so that $A + B = O$.
   Consequently, a zero matrix is produced by adding a matrix and its additive inverse.
 
 

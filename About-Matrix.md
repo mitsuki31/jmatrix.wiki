@@ -78,24 +78,52 @@ The **arithmetic operations** of addition, subtraction, multiplication can also 
 To add two matrices, they must have the same dimensions (the same number of [rows](#matrix-row) and [columns](#matrix-column)).  
 The **addition** is performed by adding the corresponding elements of the matrices.
 
+**Example on Square Matrix:**
+
 ```math
  \begin{bmatrix}
-   1 & 2 \\
-   3 & 4
+   a_{1,1} & a_{1,2} \\
+   a_{2,1} & a_{2,2}
  \end{bmatrix}
 
  +
 
  \begin{bmatrix}
-   5 & 6 \\
-   7 & 8
+   b_{1,1} & b_{1,2} \\
+   b_{2,1} & b_{2,2}
  \end{bmatrix}
 
  =
 
  \begin{bmatrix}
-   6 & 8 \\
-   10 & 12
+   a_{1,1} + b_{1,1} & a_{1,2} + b_{1,2} \\
+   a_{2,1} + b_{2,1} & a_{2,2} + b_{2,2}
+ \end{bmatrix}
+```
+
+**Example on Rectangle Matrix:**
+
+```math
+ \begin{bmatrix}
+   a_{1,1} & a_{1,2} \\
+   a_{2,1} & a_{2,2} \\
+   a_{3,1} & a_{3,2}
+ \end{bmatrix}
+
+ +
+
+ \begin{bmatrix}
+   b_{1,1} & b_{1,2} \\
+   b_{2,1} & b_{2,2} \\
+   b_{3,1} & b_{3,2}
+ \end{bmatrix}
+
+ =
+
+ \begin{bmatrix}
+   a_{1,1} + b_{1,1} & a_{1,2} + b_{1,2} \\
+   a_{2,1} + b_{2,1} & a_{2,2} + b_{2,2} \\
+   a_{3,1} + b_{3,1} & a_{3,2} + b_{3,2}
  \end{bmatrix}
 ```
 

@@ -78,6 +78,29 @@ The **arithmetic operations** of addition, subtraction, multiplication can also 
 To add two matrices, they must have the same dimensions (the same number of [rows](#matrix-row) and [columns](#matrix-column)).  
 The **addition** is performed by adding the corresponding elements of the matrices.
 
+<a name="prop-matrix-add"></a>**Properties of Matrix Addition:**
+
+- **Closure Property**
+  The matrices can performs the matrix addition, if and only if the order or dimensions (the number of rows and columns)
+  of the matrices are equal. The addition for matrices with different sizes are not defined.
+
+- **Commutative Property**
+  If $A$ and $B$ are two matrices of the same order, such as $m \times n$,
+  the addition of the two matrices is commutative, meaning that $A + B = B + A$.
+
+- **Associative Property**
+  If the three matrices $A$, $B$, and $C$ are all of the same order, such as $m \times n$,
+  then the addition of the three matrices is associative, that is, $A + (B + C) = (A + B) + C$.
+
+- **Additive Identity**
+  There is an identity element for every matrix of size $m x n$. As a result, if $A$ is an order matrix of size $m$ by $n$,
+  then its additive identity will be a zero matrix of the same order, so that $A + O = A$ (where $O$ is an additive identity).
+
+- **Additive Inverse**
+  If $A$ is any matrix of order $m \times n$, then $B (= -A)$ of the same order will be $A$'s additive inverse, so that $A + B = O$.
+  Consequently, a zero matrix is produced by adding a matrix and its additive inverse.
+
+
 **Example on Square Matrix:**
 
 ```math

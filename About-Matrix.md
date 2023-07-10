@@ -80,28 +80,43 @@ The **addition** is performed by adding the corresponding elements of the matric
 
 <a name="prop-matrix-add"></a>**Properties of Matrix Addition:**
 
-- **Closure Property**
-  The matrices can performs the matrix addition, if and only if the order or dimensions (the number of rows and columns)
+- <u>**Closure Property**</u>  
+  &nbsp; &nbsp; The matrices can performs the matrix addition, if and only if the order or dimensions (the number of rows and columns)
   of the matrices are equal. The addition for matrices with different sizes are not defined.
 
-- **Commutative Property**
-  If $A$ and $B$ are two matrices of the same order, such as $m \times n$,
-  the addition of the two matrices is commutative, meaning that $A + B = B + A$.
+- <u>**Commutative Property**</u>  
+  &nbsp; &nbsp; If $A$ and $B$ are two matrices of the same order, such as $m \times n$,
+  the addition of the two matrices is commutative, meaning that...
+```math
+A + B \equiv B + A
+```
 
-- **Associative Property**
-  If the three matrices $A$, $B$, and $C$ are all of the same order, such as $m \times n$,
-  then the addition of the three matrices is associative, that is, $A + (B + C) = (A + B) + C$.
+- <u>**Associative Property**</u>  
+  &nbsp; &nbsp; If the three matrices $A$, $B$, and $C$ are all of the same order, such as $m \times n$,
+  then the addition of the three matrices is associative, that is...
+```math
+A + (B + C) \equiv (A + B) + C
+```
 
-- **Additive Identity**
-  There is an identity element for every matrix of size $m x n$. As a result, if $A$ is an order matrix of size $m$ by $n$,
+- <u>**Additive Identity**</u>  
+  &nbsp; &nbsp; There is an identity element for every matrix of size $m \times n$. As a result, if $A$ is an order matrix of size $m$ by $n$,
   then its additive identity will be a zero matrix of the same order, so that $A + O = A$ (where $O$ is an additive identity).
 
-- **Additive Inverse**
-  If $A$ is any matrix of order $m \times n$, then $B (= -A)$ of the same order will be $A$'s additive inverse, so that $A + B = O$.
+- <u>**Additive Inverse**</u>  
+  &nbsp; &nbsp; If $A$ is any matrix of order $m \times n$, then $B (= -A)$ of the same order will be $A$'s additive inverse, so that $A + B = O$.
   Consequently, a zero matrix is produced by adding a matrix and its additive inverse.
 
 
-**Example on Square Matrix:**
+**Formula of Matrix Addition:**
+
+```math
+A + B = [a_{ij}]_{m \times n} + [b_{ij}]_{m \times n} = [a_{ij} + b_{ij}]_{m \times n}
+```
+
+
+**Example:**
+
+- Square Matrix
 
 ```math
  \begin{bmatrix}
@@ -115,16 +130,18 @@ The **addition** is performed by adding the corresponding elements of the matric
    b_{1,1} & b_{1,2} \\
    b_{2,1} & b_{2,2}
  \end{bmatrix}
+```
 
- =
+$$ \Downarrow $$
 
+```math
  \begin{bmatrix}
    a_{1,1} + b_{1,1} & a_{1,2} + b_{1,2} \\
    a_{2,1} + b_{2,1} & a_{2,2} + b_{2,2}
  \end{bmatrix}
 ```
 
-**Example on Rectangle Matrix:**
+- Rectangular Matrix
 
 ```math
  \begin{bmatrix}
@@ -140,9 +157,11 @@ The **addition** is performed by adding the corresponding elements of the matric
    b_{2,1} & b_{2,2} \\
    b_{3,1} & b_{3,2}
  \end{bmatrix}
+```
 
- =
+$$ \Downarrow $$
 
+```math
  \begin{bmatrix}
    a_{1,1} + b_{1,1} & a_{1,2} + b_{1,2} \\
    a_{2,1} + b_{2,1} & a_{2,2} + b_{2,2} \\
@@ -152,27 +171,76 @@ The **addition** is performed by adding the corresponding elements of the matric
 
 ## <a name="matrix-sub"></a> Subtraction
 
-Similar to [addition](#matrix-add), two matrices can be subtracted if they have the same dimensions.  
+Similar to [addition](#matrix-add), two matrices can be subtracted if they have the same dimensions, and its also have the same properties with the [matrix addition](#prop-matrix-add).  
 **Subtraction** is performed by subtracting the corresponding elements of the matrices.
+
+**Formula of Matrix Subtraction:**
+
+```math
+A - B = [a_{ij}]_{m \times n} - [b_{ij}]_{m \times n} = [a_{ij} - b_{ij}]_{m \times n}
+```
+
+<p align="center">Or</p>
+
+```math
+A - B = A + (-B)
+```
+> **Note:** $-B$ is the inverse of matrix $B$.  
+
+In other words, that matrix subtraction is an addition of the inverse of a matrix to the given matrix.
+
+**Example:**
+
+- Square Matrix
 
 ```math
  \begin{bmatrix}
-   1 & 2 \\
-   3 & 4
+   a_{1,1} & a_{1,2} \\
+   a_{2,1} & a_{2,2}
  \end{bmatrix}
 
  -
 
  \begin{bmatrix}
-   5 & 6 \\
-   7 & 8
+   b_{1,1} & b_{1,2} \\
+   b_{2,1} & b_{2,2}
+ \end{bmatrix}
+```
+
+$$ \Downarrow $$
+
+```math
+ \begin{bmatrix}
+   a_{1,1} - b_{1,1} & a_{1,2} - b_{1,2} \\
+   a_{2,1} - b_{2,1} & a_{2,2} - b_{2,2}
+ \end{bmatrix}
+```
+
+- Rectangular Matrix
+
+```math
+ \begin{bmatrix}
+   a_{1,1} & a_{1,2} \\
+   a_{2,1} & a_{2,2} \\
+   a_{3,1} & a_{3,2}
  \end{bmatrix}
 
- =
+ -
 
  \begin{bmatrix}
-   -4 & -4 \\
-   -4 & -4
+   b_{1,1} & b_{1,2} \\
+   b_{2,1} & b_{2,2} \\
+   b_{3,1} & b_{3,2}
+ \end{bmatrix}
+```
+
+$$ \Downarrow $$
+
+```math
+ \begin{bmatrix}
+   a_{1,1} - b_{1,1} & a_{1,2} - b_{1,2} \\
+   a_{2,1} - b_{2,1} & a_{2,2} - b_{2,2} \\
+   a_{3,1} - b_{3,1} & a_{3,2} - b_{3,2}
  \end{bmatrix}
 ```
 

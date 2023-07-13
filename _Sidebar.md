@@ -1,4 +1,5 @@
-# Pages
+JMatrix's Wiki Pages
+--------------------
 
 <!-- Home -->
 <details><summary><a href="./Home">Home</a></summary>

@@ -1,4 +1,4 @@
-<details><summary>Pages</summary>
+# Pages
 
 <!-- Home -->
 <details><summary><a href="./Home">Home</a></summary>
@@ -46,7 +46,5 @@
   - [Matrix Multiplication](./Matrix-Operations#mult-matrices)
     + Properties of Matrix Multiplication
   - [Transposition](./Matrix-Operations#transpose-matrix)
-
-</details>
 
 </details>

@@ -1,27 +1,32 @@
-If you're new to JMatrix, this section will help you get up and running quickly.  
+# Getting Started
+
+If you're new to JMatrix project and want to build the project with different Java version, this section will help you get up and running quickly.  
+
 Here's what you'll learn:
-- [List of Make Commands](#make-cmd-list)
+- [List of Make's Rules](#make-cmd-list)
 - [Build the Project](#build-project)
-    - [Build using Make](#make-build)
+    - [Build Using Make](#make-build)
         + [Activating Verbose Output](#verbose-manual)
         + [Include the Source Files](#include-src_manual)
-    - [Build using Maven](#maven-build)
+    - [Build Using Maven](#maven-build)
         + [Include the Source Files](#include-src_manual-maven)
-- [How to Use the `jar` file?](#jar-usage)
+- [How to Use the JAR File?](#jar-usage)
 
 ---
 
-# <a name="make-cmd-list"></a> List of Make Commands
+# <a name="make-cmd-list"></a> List of Make's Rules
 
 |        Command       |    Description    |
-|----------------------|-------------------|
-|        `make`        | Print the help message and list commands of `make`. |
-|    `make compile`    | Compile all the source files of JMatrix. |
-|    `make package`    | Create `jar` file from generated class files. |
-|     `make usage`     | Print the tree representing example usages for build the project. |
-| `make check-verbose` | Check whether the verbose status is `ACTIVATED` or `DEACTIVATED`. |
-|     `make clean`     | Delete `target/` directory recursively. |
-|   `make cleanbin`    | Only delete the `target/classes/` directory recursively. |
+|:---------------------|-------------------|
+| `make` | Prints the help message and list of rules. |
+| `make compile` | Compiles all the source files (`.java`). |
+| `make package` | Creates the archived package of compiled classes. |
+| `make build-docs` | Generates the HTML pages of javadocs. |
+| `make usage` | Prints the tree representing example usages for build the project. |
+| `make check-verbose` | Checks whether the verbose status is `ACTIVATED` or `DEACTIVATED`. |
+| `make clean` | Cleans up the working directories thoroughly. |
+| `make cleanbin` | Cleans the compiled classes only. |
+| `make cleandocs` | Cleans the generated HTML documentation pages. |
 <br>
 
 

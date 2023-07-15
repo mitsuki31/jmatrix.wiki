@@ -1,9 +1,7 @@
-# Getting Started
+### Table of Contents
 
-If you're new to JMatrix project and want to build the project with different Java version, this section will help you get up and running quickly.  
-
-Here's what you'll learn:
-- [List of Make's Rules](#make-cmd-list)
+- [Make's Rules](#make-cmd-list)
+- [Maven's Profiles](#maven-profile-list)
 - [Build the Project](#build-project)
     - [Build Using Make](#make-build)
         + [Activating Verbose Output](#verbose-manual)
@@ -12,38 +10,60 @@ Here's what you'll learn:
         + [Include the Source Files](#include-src_manual-maven)
 - [How to Use the JAR File?](#jar-usage)
 
+# Getting Started
+
+If you're new to **JMatrix** project and want to build the project with different **Java** version, this section will help you get up and running quickly.
+
 ---
 
-# <a name="make-cmd-list"></a> List of Make's Rules
+## <a name="make-cmd-list" /> Make's Rules
 
 |        Command       |    Description    |
 |:---------------------|-------------------|
-| `make` | Prints the help message and list of rules. |
-| `make compile` | Compiles all the source files (`.java`). |
-| `make package` | Creates the archived package of compiled classes. |
-| `make build-docs` | Generates the HTML pages of javadocs. |
-| `make usage` | Prints the tree representing example usages for build the project. |
-| `make check-verbose` | Checks whether the verbose status is `ACTIVATED` or `DEACTIVATED`. |
-| `make clean` | Cleans up the working directories thoroughly. |
-| `make cleanbin` | Cleans the compiled classes only. |
-| `make cleandocs` | Cleans the generated HTML documentation pages. |
-<br>
+| _\*no args_ | Prints the help message and list of rules. |
+| `compile` | Compiles all the source files (`.java`). |
+| `package` | Creates the archived package of compiled classes. |
+| `build-docs` | Generates the HTML pages of javadocs. |
+| `usage` | Prints the tree representing example usages for build the project. |
+| `check-verbose` | Checks whether the verbose status is `ACTIVATED` or `DEACTIVATED`. |
+| `clean` | Cleans up the working directories thoroughly. |
+| `cleanbin` | Cleans the compiled classes only. |
+| `cleandocs` | Cleans the generated HTML documentation pages. |
+
+
+## <a name="make-opt-list" /> Make's Options
+
+|    Option    |     Description     |   Type   |
+|:-------------|---------------------|----------|
+| `FLAGS` | Append flags or options to specific command or rule (:warning: Experimental option). | String |
+| `INCLUDE-SRC` | Whether to include the source files while packaging (Only for `package` rule). | Boolean |
+| `LINT` | Whether to invoke the linter during the compilation. | Boolean |
+| `VERBOSE` | Whether to activate the verbose output for debugging (Only `build-docs` rule that supported verbose mode `all`, [more details](https://github.com/mitsuki31/jmatrix/pull/57)). | Boolean, String |
+
+
+## <a name="maven-profile-list" /> Maven's Profiles
+
+|    Profile Name    |    Description    |
+|:-------------------|-------------------|
+| `include-src`      | Includes the source files while packaging. |
 
 
 For list of [Maven][maven] commands, please refer to [this website](https://maven.apache.org/guides/getting-started/index.html).
 
 ---
 
-# <a name="build-project"></a> Build the Project
+## <a name="build-project" /> Build the Project
 
 Before build the project, the first thing that need to do is clone the repository.
-```bash|cmd
+```bash
 git clone https://github.com/mitsuki31/jmatrix.git
 ```
+> :grey_exclamation: **Note:** Branch `master` is always get updated but it looks *dirty* (some new features may still buggy),
+> if you want stable version, use the latest version instead.
 
 You can also check the latest release [here](https://github.com/mitsuki31/jmatrix/releases/latest).
 
-## <a name="make-build"></a> Build using Make
+### <a name="make-build" /> Build using Make
 
 ```bash
 make [options] [...] [arguments]
@@ -69,7 +89,7 @@ make [options] VERBOSE[=<bool>] INCLUDE-SRC[=<bool>]
     > And does not touch the generated `jar` file neither other directories.
 
 
-### <a name="verbose-manual"></a> Activating Verbose Output
+#### <a name="verbose-manual" /> Activating Verbose Output
 
 **Syntax:**  
 ```bash
@@ -100,7 +120,7 @@ make [options] VERBOSE[=<bool>]
     > It because you have already export `VERBOSE` variable when you activate it, and `Make`  
     > only checks value of `VERBOSE` variable when it's equivalents to `true`.
 
-### <a name="include-src_manual"></a> Include the Source Files
+#### <a name="include-src_manual" /> Include the Source Files
 
 **Syntax:**  
 ```bash
@@ -133,7 +153,7 @@ make compile package cleanbin check-verbose VERBOSE=true INCLUDE-SRC=true
 ---
 
 
-## <a name="maven-build"></a> Build using Maven
+### <a name="maven-build" /> Build using Maven
 
 1. Compile all the source files
     ```bash|cmd
@@ -148,7 +168,7 @@ make compile package cleanbin check-verbose VERBOSE=true INCLUDE-SRC=true
     mvn install
     ```
 
-### <a name="include-src_manual-maven"></a> Include the Source Files
+#### <a name="include-src_manual-maven" /> Include the Source Files
 
 You can also include the source files on [Maven][maven] using `include-src` profile.
 
@@ -156,7 +176,7 @@ You can also include the source files on [Maven][maven] using `include-src` prof
 mvn package -P include-src
 ```
 
-## <a name="jar-usage"></a> How to Use the `jar` file?
+### <a name="jar-usage" /> How to Use the JAR File?
 
 It's very simple, the only need to do is:  
 - Compile the Program
@@ -243,7 +263,8 @@ Example:
 
 ---
 
-For more details information, please check the official website:
+## See Also
+
 - [GNU Make][make]
 - [Maven][maven]
 - [Git Bash][git_bash]

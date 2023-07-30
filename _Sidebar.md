@@ -25,11 +25,11 @@ JMatrix's Wiki Pages
 <details><summary><a href="./Introduction-to-Matrix">Introduction to Matrix</a></summary>
 
 - [What is Matrix?](./Introduction-to-Matrix#what-matrix)
-  - [Row Matrix](./Introduction-to-Matrix#matrix-row)
-    + [Properties of Row Matrix](./Introduction-to-Matrix#prop-row-matrix)
-  - [Column Matrix](./Introduction-to-Matrix#matrix-column)
-    + [Properties of Column Matrix](./Introduction-to-Matrix#prop-column-matrix)
-  - [Order of Matrix](./Introduction-to-Matrix#matrix-order)
+  - [Matrix Row](./Introduction-to-Matrix#matrix-row)
+    + [Properties of Matrix Row](./Introduction-to-Matrix#prop-row-matrix)
+  - [Matrix Column](./Introduction-to-Matrix#matrix-column)
+    + [Properties of Matrix Column](./Introduction-to-Matrix#prop-column-matrix)
+  - [Matrix Order](./Introduction-to-Matrix#matrix-order)
 
 </details>
 

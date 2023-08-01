@@ -1,6 +1,6 @@
-## Welcome to JMatrix wikis!
+## 🎉 Welcome to JMatrix wikis!
 
-Here you can see all documentations about **JMatrix**, how to build the project, usage, and more.
+This documentation aims to provide you with the necessary information to use and build the project effectively.
 In this **JMatrix** wikis, it also provides about matrix and some basic matrix operations.
 
 ### Table of Contents
@@ -41,38 +41,139 @@ In this **JMatrix** wikis, it also provides about matrix and some basic matrix o
 </details>
 
 
-## About JMatrix
+## 🪐 About JMatrix
 
-**JMatrix** is a **Java** library designed to simplify matrix operations.
-It provides a set of intuitive methods to perform common matrix operations with ease.
+**JMatrix** is an educational [Java][java-wiki] library and designed to facilitate and simplify [matrix operations](./Matrix-Operations).  
+It offers a range of intuitive methods to perform common matrix operations with ease, making it an ideal learning tool for high school students exploring [linear algebra][linear-algebra-wiki] concepts.
 
-With **JMatrix**, you can create matrices of various dimensions, initialize them with values, and perform operations such as addition, subtraction, multiplication, and transposition. It supports both square and rectangular matrix.
+```math
+\begin{matrix}
+  % ::: Title
+  \mathbf{Example \; Matrix} \\
 
-**JMatrix** provides basic matrix operations, such as:
-* [Addition](./Matrix-Operations#matrix-add)
-* [Subtraction](./Matrix-Operations#matrix-sub)
-* [Multiplication](./Matrix-Operations#matrix-mult)
-* [Transposition](./Matrix-Operations#transpose-matrix)
-* *(more operations will be added soon)*
+  % ::: Matrix
+  \begin{matrix}
+    \\ m_1 \\ m_2 \\ m_3 \\ m_4 \\ \vdots \\ m_\infty
+  \end{matrix} \hspace{-0.2em}
 
-More details about matrix you can refer to "[Introduction to Matrix](./Introduction-to-Matrix)" section,
-or if you want to know about basic matrix operations you can refer to "[Matrix Operations](./Matrix-Operations)" section.
+  \begin{matrix}
+    \\ \left [ \begin{matrix} \\ \\ \\ \\ \\ \\ \\ \end{matrix} \right .
+  \end{matrix}
 
----
+  \begin{matrix}
+    n_1 & n_2 & n_3 & n_4 & \cdots & n_\infty \\ \hline
+    a_{1,1} & a_{1,2} & a_{1,3} & a_{1,4} & \cdots & a_{1,n} \\
+    a_{2,1} & a_{2,2} & a_{2,3} & a_{2,4} & \cdots & a_{2,n} \\
+    a_{3,1} & a_{3,2} & a_{3,3} & a_{3,4} & \cdots & a_{3,n} \\
+    a_{4,1} & a_{4,2} & a_{4,3} & a_{4,4} & \cdots &a_{4,n} \\
+    \vdots  & \vdots & \vdots & \vdots & \ddots & \vdots \\
+    a_{m,1} & a_{m,2} & a_{m,3} & a_{m,4} & \cdots & a_{m,n}
+  \end{matrix}
 
-You can build the **JMatrix** by yourself if you want to make it supports different **Java** version (such the latest version),
-the project can be easily to build by using [Maven] or you can also use [Make].  
-> :grey_exclamation: **Note:** If you want to build using [Make], make sure you've installed the following programs:  
-> - [Python] (min. version 3.7)
-> - [Git Bash] (latest version)
+  \begin{matrix}
+    \\ \left. \begin{matrix} \\ \\ \\ \\ \\ \\ \\ \end{matrix} \right ]_{m \times n}
+  \end{matrix}
+\end{matrix}
+```
+
+With **JMatrix**, students or users can create matrices of various dimensions, initialize them with values, and perform basic [matrix operations](./Matrix-Operations). It supports both square and rectangular matrices, allowing users to explore various scenarios and understand the properties of different matrix types.
+
+```math
+% ::: Square Matrix
+\begin{matrix}
+  \mathbf{Square \; Matrix} \\ \left [
+  \begin{matrix}
+    a_{1,1} & a_{1,2} & a_{1,3} \\
+    a_{2,1} & a_{2,2} & a_{2,3} \\
+    a_{3,1} & a_{3,2} & a_{3,3}
+  \end{matrix} \right ]_{3 \times 3} \\ \\ \\
+\end{matrix}
+
+\hspace{25pt}
+
+% ::: Rectangular Matrix
+\begin{matrix}
+  \mathbf{Rectangular \; Matrix} \\ \left [
+  \begin{matrix}
+    a_{1,1} & a_{1,2} \\
+    a_{2,1} & a_{2,2} \\
+    a_{3,1} & a_{3,2} \\
+    a_{4,1} & a_{4,2} \\
+    a_{5,1} & a_{5,2}
+  \end{matrix} \right ]_{5 \times 2}
+\end{matrix}
+```
+
+The library is meant to be user-friendly, making it accessible to students or users with varying levels of programming experience. It is designed to be a valuable resource for learning and practicing matrix operations.
+
+More details about matrix you can refer to "[Introduction to Matrix](./Introduction-to-Matrix)" page, or if you want to know about basic matrix operations you can refer to "[Matrix Operations](./Matrix-Operations)" page.
+
+### 🎲 Features
+
+**JMatrix** provides the following basic matrix operations:
+
+- [Addition](./Matrix-Operations#matrix-add)
+- [Subtraction](./Matrix-Operations#matrix-sub)
+- [Multiplication](./Matrix-Operations#matrix-mult)
+- [Transposition](./Matrix-Operations#transpose-matrix)
+- *(additional matrix operations will be added in the future)*
+
+In addition to the fundamental matrix operations, **JMatrix** also includes matrix type checkers, allowing students or users to identify certain characteristics of matrices:
+
+- `isDiagonal`        - Check whether the matrix is diagonal.
+- `isSquare`          - Check whether the matrix is square.
+- `isLowerTriangular` - Check whether the matrix is lower triangular.
+- `isUpperTriangular` - Check whether the matrix is upper triangular.
+- *(more matrix type checkers will be added in the future)*.
+
+
+## 🚨 Important Note
+
+Please keep in mind that **JMatrix** is currently in development and primarily intended for educational purposes. While it offers valuable learning opportunities for high school students exploring [linear algebra][linear-algebra-wiki] and matrix operations, it may not be suitable for large-scale projects or production environments.
+
+We hope that **JMatrix** will serve as a valuable resource for high school students exploring the fascinating world of [linear algebra][linear-algebra-wiki] and matrix operations.
+
+## 🔌 Installation
+
+If you are interested in obtaining the latest stable version of the **JMatrix** project, we highly recommend downloading and using the [latest version][latest-ver]. This ensures better stability and usability, providing you with an improved experience.
+
+For users who wish to customize **JMatrix** to support different [Java] versions, you have the option to build the project yourself. Building the project is straightforward and can be done using either [Maven] or [Make].
+
+> :grey_exclamation: **Note:** If you choose to build using [Make], please ensure that you have the following programs installed:  
 >
-> For Windows user, it's recommended to install and use [Git Bash] as shell environment.
-> This is because the `Makefile` itself only supported **Bash** language.
+> [**Java**] (minimum version 11, recommended 17)  
+> [**Python**] (minimum version 3.7, recommended 3.11)  
+> [**Git Bash**] (latest version)  
+> 
+> For **Windows** users, we recommend installing and using [Git Bash] as your shell environment. The `Makefile` is designed to be compatible with [Bash][bash-wiki], making [Git Bash] the ideal choice.
 
-For more details about build the project, you can refer to "[Build the Project](./Getting-Started#build-project)" section.
+For more detailed instructions on building the project, you can refer to the "[Build the Project](./Getting-Started#build-project)" section in the documentation.
 
 
+## 🔎 See Also
+
+- "[Getting Started](./Getting-Started)"
+- "[Introduction to Matrix](./Introduction-to-Matrix)"
+- "[Matrix Operations](./Matrix-Operations)"
+
+
+## 🔗 External Links
+
+- [Wikipedia](https://en.m.wikipedia.org)
+- [Oracle](https://www.oracle.com)
+- [Maven Apache][Maven]
+- [Python]
+- [MinGW](https://www.mingw-w64.org)
+
+
+[Java]: https://www.oracle.com/java/technologies/downloads
 [Maven]: https://maven.apache.org/
 [Make]: https://www.mingw-w64.org/downloads/
 [Python]: https://www.python.org
 [Git Bash]: https://git-scm.com/downloads
+
+[bash-wiki]: https://en.m.wikipedia.org/wiki/Bash_(Unix_shell)
+[java-wiki]: https://en.m.wikipedia.org/wiki/Java_(programming_language)
+[linear-algebra-wiki]: https://en.m.wikipedia.org/wiki/Linear_algebra
+
+[latest-ver]: https://github.com/mitsuki31/jmatrix/releases/latest

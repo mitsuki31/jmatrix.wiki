@@ -141,9 +141,9 @@ For users who wish to customize **JMatrix** to support different [Java] versions
 
 > :grey_exclamation: **Note:** If you choose to build using [Make], please ensure that you have the following programs installed:  
 >
-> [**Java**] (minimum version 11, recommended 17)  
-> [**Python**] (minimum version 3.7, recommended 3.11)  
-> [**Git Bash**] (latest version)  
+> - [Java] (minimum version 11, recommended 17)  
+> - [Python] (minimum version 3.7, recommended 3.11)  
+> - [Git Bash] (latest version)  
 > 
 > For **Windows** users, we recommend installing and using [Git Bash] as your shell environment. The `Makefile` is designed to be compatible with [Bash][bash-wiki], making [Git Bash] the ideal choice.
 

@@ -4,7 +4,10 @@ JMatrix's Wiki Pages
 <!-- Home -->
 <details><summary><a href="./Home">Home</a></summary>
 
-- [About JMatrix](./Home#About-JMatrix)
+- [🪐 About JMatrix](./Home#About-JMatrix)
+  - [🎲 Features](./Home#-features)
+- [🚨 Important Note](./Home#-important-note)
+- [🔌 Installation](./Home#-installation)
 
 </details>
 

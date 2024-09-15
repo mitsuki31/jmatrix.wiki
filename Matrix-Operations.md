@@ -116,7 +116,9 @@ Consequently, a zero matrix is produced by adding a matrix and its additive inve
 ```math
 \boxed{A - B = A + (-B)}
 ```
-> 🔖 **Note:** $-B$ is the inverse of matrix $B$.  
+
+> [!NOTE]  
+> ($-B$) is the inverse of matrix $B$.  
 > In other words, that matrix subtraction is an addition of the inverse of a matrix to the given matrix.
 
 **Example:**
@@ -172,7 +174,8 @@ When a matrix is multiplied by a scalar (a single number), each element of the m
 
 $$ \boxed{cA = A} $$
 
-> 🔖 **Note:** The matrix denoted by $A$ and the scalar by $c$ (often denoted with lowercase letters).
+> [!NOTE]  
+> The matrix denoted by $A$ and the scalar by $c$ (often denoted with lowercase letters).
 
 ```math
  A =
@@ -521,10 +524,14 @@ $$ \boxed{(c + d)A \equiv cA + dA} $$
 \boxed{1A = A}
 ```
 
+&nbsp; &nbsp; The multiplicative identity in matrix operations refers to the identity matrix, which, when multiplied by any compatible matrix, leaves the original matrix unchanged. In the context of linear algebra, this concept ensures that multiplying a matrix by the identity matrix yields the matrix itself, preserving its values.
+
 ##### <u>**Multiplicative Zero**</u>
 ```math
 \boxed{0A = O}
 ```
+
+&nbsp; &nbsp; The multiplicative zero property in matrix operations refers to the result of multiplying any matrix by a zero matrix, which yields a zero matrix of the same dimensions. This property is analogous to the zero property in scalar multiplication, ensuring that multiplying by zero annuls the values in the matrix.
 
 
 ### <a name="mult-matrices"></a> &nbsp; Matrix Multiplication
@@ -566,8 +573,10 @@ There are also special cases where $A \times B$ can be equal to $B \times A$. On
 
 ## <a name="transpose-matrix"></a> Transposition
 
-&nbsp; &nbsp; The **transpose of a matrix** is obtained by changing the [rows](#matrix-row) into [columns](#matrix-column) and [columns](#matrix-column) into [rows](#matrix-row) for a given matrix. Which means it switches [row](#matrix-row) and [column](#matrix-column) indices of the matrix by producing another matrix, and the transposed matrix is often denoted by $A^{T}$, $A^{t}$, or $A^{tr}$. The **transpose of a matrix** was introduced in **1858** by the **British** mathematician, [**Arthur Cayley**](https://en.wikipedia.org/wiki/Arthur_Cayley).  
-> 💡 **Tips:** Repeating the process to transposed matrix will reset their elements position to original position.  
+&nbsp; &nbsp; The **transpose of a matrix** is obtained by changing the [rows](#matrix-row) into [columns](#matrix-column) and [columns](#matrix-column) into [rows](#matrix-row) for a given matrix. Which means it switches [row](#matrix-row) and [column](#matrix-column) indices of the matrix by producing another matrix, and the transposed matrix is often denoted by $A^{T}$, $A^{t}$, or $A^{tr}$. The **transpose of a matrix** was introduced in **1858** by the **British** mathematician, [**Arthur Cayley**](https://en.wikipedia.org/wiki/Arthur_Cayley).
+
+> [!NOTE]  
+> 💡 **Tip:** Repeating the process to transposed matrix will reset their elements position to original position.
 > And it can be denoted by $(A^{T})^{T}$.
 
 ```math
@@ -586,7 +595,7 @@ M^{T} =
  \end{bmatrix}
 ```
 
-In the example above, the rows and columns indices of matrix $M$ switched from $2 \times 3$ to $3 \times 2$.  
+In the example above, the rows and columns indices of matrix $M$ switched from $2 \times 3$ to $3 \times 2$.
 If the matrix performs transposition once again, the indices back to their original position.
 
 ```math

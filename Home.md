@@ -37,14 +37,14 @@ In this **JMatrix** wikis, it also provides about matrix and some basic matrix o
     * [Scalar Multiplication](./Matrix-Operations#mult-scalar)
       + [Properties of Scalar Multiplication](./Matrix-Operations#prop-mult-scalar)
     * [Matrix Multiplication](./Matrix-Operations#mult-matrices)
+      + [Properties of Matrix Multiplication](./Matrix-Operations#prop-mult-matrix)
   - [Transposition](./Matrix-Operations#transpose-matrix)
 </details>
 
 
 ## 🪐 About JMatrix
 
-**JMatrix** is an educational [Java][java-wiki] library and designed to facilitate and simplify [matrix operations](./Matrix-Operations).  
-It offers a range of intuitive methods to perform common matrix operations with ease, making it an ideal learning tool for high school students exploring [linear algebra][linear-algebra-wiki] concepts.
+**JMatrix** is a lightweight [Java][java-wiki] library that provides essential [matrix operations](./Matrix-Operations) like addition, subtraction, multiplication, and determinant calculation. Designed with simplicity in mind, it is perfect for educational purposes and small-scale projects involving [linear algebra][linear-algebra-wiki]. The library also supports custom matrix sizes and efficient handling of matrix operations for both square and rectangular matrices.
 
 ```math
 \begin{matrix}
@@ -76,7 +76,7 @@ It offers a range of intuitive methods to perform common matrix operations with 
 \end{matrix}
 ```
 
-With **JMatrix**, students or users can create matrices of various dimensions, initialize them with values, and perform basic [matrix operations](./Matrix-Operations). It supports both square and rectangular matrices, allowing users to explore various scenarios and understand the properties of different matrix types.
+With **JMatrix**, users can create matrices of various dimensions, initialize them with values, and perform basic [matrix operations](./Matrix-Operations). It supports both square and rectangular matrices, allowing users to explore various scenarios and understand the properties of different matrix types.
 
 ```math
 % ::: Square Matrix
@@ -104,7 +104,7 @@ With **JMatrix**, students or users can create matrices of various dimensions, i
 \end{matrix}
 ```
 
-The library is meant to be user-friendly, making it accessible to students or users with varying levels of programming experience. It is designed to be a valuable resource for learning and practicing matrix operations.
+The library is meant to be user-friendly, making it accessible to students or users with varying levels of programming experience. It is designed to be a valuable resource for learning and practicing basic matrix operations.
 
 More details about matrix you can refer to "[Introduction to Matrix](./Introduction-to-Matrix)" page, or if you want to know about basic matrix operations you can refer to "[Matrix Operations](./Matrix-Operations)" page.
 
@@ -116,22 +116,22 @@ More details about matrix you can refer to "[Introduction to Matrix](./Introduct
 - [Subtraction](./Matrix-Operations#matrix-sub)
 - [Multiplication](./Matrix-Operations#matrix-mult)
 - [Transposition](./Matrix-Operations#transpose-matrix)
-- *(additional matrix operations will be added in the future)*
+- [Trace](https://en.wikipedia.org/wiki/Trace_(linear_algebra))
+- [Determinant](https://en.wikipedia.org/wiki/Determinant)
 
 In addition to the fundamental matrix operations, **JMatrix** also includes matrix type checkers, allowing students or users to identify certain characteristics of matrices:
 
-- `isDiagonal`        - Check whether the matrix is diagonal.
-- `isSquare`          - Check whether the matrix is square.
-- `isLowerTriangular` - Check whether the matrix is lower triangular.
-- `isUpperTriangular` - Check whether the matrix is upper triangular.
-- *(more matrix type checkers will be added in the future)*.
-
+- `isDiagonal`          - Check whether the matrix is [diagonal]( https://en.wikipedia.org/wiki/Diagonal_matrix).
+- `isSquare`            - Check whether the matrix is [square](https://en.wikipedia.org/wiki/Square_matrix).
+- `isLowerTriangular`   - Check whether the matrix is [lower triangular](https://en.wikipedia.org/wiki/Triangular_matrix).
+- `isUpperTriangular`   - Check whether the matrix is [upper triangular](https://en.wikipedia.org/wiki/Triangular_matrix).
+- `isPermutationMatrix` - Check whether the matrix is [permutation matrix](https://en.wikipedia.org/wiki/Permutation_matrix).
 
 ## 🚨 Important Note
 
-Please keep in mind that **JMatrix** is currently in development and primarily intended for educational purposes. While it offers valuable learning opportunities for high school students exploring [linear algebra][linear-algebra-wiki] and matrix operations, it may not be suitable for large-scale projects or production environments.
+Please keep in mind that **JMatrix** is primarily intended for educational purposes. While it offers valuable learning opportunities for everyone exploring [linear algebra][linear-algebra-wiki] and matrix operations, it may not be suitable for large-scale projects.
 
-We hope that **JMatrix** will serve as a valuable resource for high school students exploring the fascinating world of [linear algebra][linear-algebra-wiki] and matrix operations.
+We hope that **JMatrix** will serve as a valuable resource for anyone exploring the fascinating world of [linear algebra][linear-algebra-wiki] and matrix operations.
 
 ## 🔌 Installation
 
@@ -139,15 +139,16 @@ If you are interested in obtaining the latest stable version of the **JMatrix** 
 
 For users who wish to customize **JMatrix** to support different [Java] versions, you have the option to build the project yourself. Building the project is straightforward and can be done using either [Maven] or [Make].
 
-> :grey_exclamation: **Note:** If you choose to build using [Make], please ensure that you have the following programs installed:  
+> [!NOTE]  
+> If you choose to build using [Make], please ensure that you have the following programs installed:  
 >
 > - [Java] (minimum version 11, recommended 17)  
 > - [Python] (minimum version 3.7, recommended 3.11)  
-> - [Git Bash] (latest version)  
+> - [Git Bash] (latest version when possible)  
 > 
-> For **Windows** users, we recommend installing and using [Git Bash] as your shell environment. The `Makefile` is designed to be compatible with [Bash][bash-wiki], making [Git Bash] the ideal choice.
+> Currently we're having a problem with pre-build processes on Windows systems. It is recommended to use [Maven] instead if you're using Windows to build the project, ensuring better functionality.
 
-For more detailed instructions on building the project, you can refer to the "[Build the Project](./Getting-Started#build-project)" section in the documentation.
+For more detailed instructions on building the project, you can refer to the "[Build the Project](./Getting-Started#build-project)" section in the wiki page.
 
 
 ## 🔎 See Also

@@ -48,7 +48,7 @@ JMatrix's Wiki Pages
   - [Scalar Multiplication](./Matrix-Operations#mult-scalar)
     + [Properties of Scalar Multiplication](./Matrix-Operations#prop-mult-scalar)
   - [Matrix Multiplication](./Matrix-Operations#mult-matrices)
-    + Properties of Matrix Multiplication
+    + [Properties of Matrix Multiplication](./Matrix-Operations#prop-mult-matrix)
   - [Transposition](./Matrix-Operations#transpose-matrix)
 
 </details>

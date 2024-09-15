@@ -12,15 +12,15 @@
 
 # Getting Started
 
-If you're new to **JMatrix** project and want to build the project with different **Java** version, this section will help you get up and running quickly.
+If you're new to **JMatrix** project and want to build the project with different **Java** version, this page will help you get up and running quickly.
 
 ---
 
 ## <a name="make-cmd-list" /> Make's Rules
 
-|        Command       |    Description    |
-|:---------------------|-------------------|
-| _\*no args_ | Prints the help message and list of rules. |
+|    **Rule Name**     |  **Description**  |
+|:--------------------:|-------------------|
+| `help` | Prints the help message and list of rules. |
 | `compile` | Compiles all the source files (`.java`). |
 | `package` | Creates the archived package of compiled classes. |
 | `build-docs` | Generates the HTML pages of javadocs. |
@@ -33,18 +33,18 @@ If you're new to **JMatrix** project and want to build the project with differen
 
 ## <a name="make-opt-list" /> Make's Options
 
-|    Option    |     Description     |   Type   |
-|:-------------|---------------------|----------|
-| `FLAGS` | Append flags or options to specific command or rule (:warning: Experimental option). | String |
-| `INCLUDE_SRC` | Whether to include the source files while packaging (Only for `package` rule). | Boolean |
-| `LINT` | Whether to invoke the linter during the compilation. | Boolean |
-| `VERBOSE` | Whether to activate the verbose output for debugging (Only `build-docs` rule that supported verbose mode `all`, [more details](https://github.com/mitsuki31/jmatrix/pull/57)). | Boolean, String |
+| **Option Name** |   **Description**   | **Type** | **Default Value** |
+|:---------------:|---------------------|:--------:|:-----------------:|
+| `FLAGS` | Append flags or options to specific rule (⚠️ Experimental option). | `string` | `""` |
+| `INCLUDE_SRC` | Whether to include the source files while packaging (Only for `package` rule). | `boolean` | `false` |
+| `LINT` | Whether to invoke the linter during the compilation. | `boolean` | `false` |
+| `VERBOSE` | Whether to activate the verbose output for debugging (Only `build-docs` rule that supported verbose mode `all`, [more details](https://github.com/mitsuki31/jmatrix/pull/57)). | `boolean` \| `string` | `false` |
 
 
 ## <a name="maven-profile-list" /> Maven's Profiles
 
-|    Profile Name    |    Description    |
-|:-------------------|-------------------|
+|  **Profile Name**  |  **Description**  |
+|:------------------:|-------------------|
 | `include-src`      | Includes the source files while packaging. |
 | `lint`             | Invokes the linter during the compilation and Javadoc generation. |
 
@@ -119,7 +119,7 @@ make [options] VERBOSE[=<bool>]
   VERBOSE=false
   ```
 
-  > :bulb: **Tips:**
+  > 💡 **Tips:**
   > You can use `VERBOSE=` to deactivate it, without using `export` and specify `value` anymore.
   > It because you have already export `VERBOSE` variable when you activate it, and `Make`
   > only checks value of `VERBOSE` variable when it's equivalents to `true`.
@@ -136,16 +136,16 @@ the build system will generated two JAR files, they are:
 - `jmatrix-<VERSION>.jar` (contains compiled source files `.class`)
 - `jmatrix-<VERSION>-sources.jar` (contains uncompiled source files `.java`)
 
-- Activate
+```bash
+make [options] INCLUDE_SRC=true
+```
 
-  ```bash
-  make [options] INCLUDE_SRC=true
-  ```
-  > This option was required only by `package` rule, it will be ignored for other rules.  
-  > For example:
-  > ```bash
-  > make package INCLUDE_SRC=true
-  > ```
+> [!NOTE]  
+> This option was required only by `package` rule, it will be ignored for other rules.
+> For example:
+> ```bash
+> make package INCLUDE_SRC=true
+> ```
 
 ---
 

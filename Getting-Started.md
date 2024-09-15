@@ -36,7 +36,7 @@ If you're new to **JMatrix** project and want to build the project with differen
 |    Option    |     Description     |   Type   |
 |:-------------|---------------------|----------|
 | `FLAGS` | Append flags or options to specific command or rule (:warning: Experimental option). | String |
-| `INCLUDE-SRC` | Whether to include the source files while packaging (Only for `package` rule). | Boolean |
+| `INCLUDE_SRC` | Whether to include the source files while packaging (Only for `package` rule). | Boolean |
 | `LINT` | Whether to invoke the linter during the compilation. | Boolean |
 | `VERBOSE` | Whether to activate the verbose output for debugging (Only `build-docs` rule that supported verbose mode `all`, [more details](https://github.com/mitsuki31/jmatrix/pull/57)). | Boolean, String |
 
@@ -46,19 +46,23 @@ If you're new to **JMatrix** project and want to build the project with differen
 |    Profile Name    |    Description    |
 |:-------------------|-------------------|
 | `include-src`      | Includes the source files while packaging. |
+| `lint`             | Invokes the linter during the compilation and Javadoc generation. |
 
 
-For list of [Maven][maven] commands, please refer to [this website](https://maven.apache.org/guides/getting-started/index.html).
+For list of [Maven][maven] built-in commands, please refer to [this website](https://maven.apache.org/guides/getting-started/index.html).
 
 ---
 
 ## <a name="build-project" /> Build the Project
 
 Before build the project, the first thing that need to do is clone the repository.
+
 ```bash
 git clone https://github.com/mitsuki31/jmatrix.git
 ```
-> :grey_exclamation: **Note:** Branch `master` is always get updated but it looks *dirty* (some new features may still buggy),
+
+> [!IMPORTANT]  
+> Branch `master` is always up-to-date but it looks *dirty* (some new features may unstable),
 > if you want stable version, use the latest version instead.
 
 You can also check the latest release [here](https://github.com/mitsuki31/jmatrix/releases/latest).
@@ -67,31 +71,31 @@ You can also check the latest release [here](https://github.com/mitsuki31/jmatri
 
 ```bash
 make [options] [...] [arguments]
-make [options] VERBOSE[=<bool>] INCLUDE-SRC[=<bool>]
+make [options] VERBOSE[=<bool>] INCLUDE_SRC[=<bool>]
 ```
 
 1. Compile all the source files
     ```bash
     make compile
     ```
-    > All the source files is located in `src/main/java/` directory.  
-    > The generated class files would be in `target/classes/` directory.
-2. Packaging and archiving all class files to `jar` file
+    All the source files are located in `"src/main/java/"` directory relative to project's root directory. And the generated class files typically will be stored in `"target/classes/"` directory.
+
+2. Packaging and archiving all generated class files into JAR file
     ```bash
     make package
     ```
-    > Generated `jar` file would be in `target/` directory.
-3. Clear all class files (Optional)
+    Generated JAR file would be in `"target/"` directory.
+
+3. Clear all generated class files (_Optional_)
     ```bash
     make cleanbin
     ```
-    > This option is only clear `target/classes/` recursively.  
-    > And does not touch the generated `jar` file neither other directories.
+    This option is to clean `"target/classes/"` recursively only and will never remove the generated JAR file neither other directories.
 
 
 #### <a name="verbose-manual" /> Activating Verbose Output
 
-**Syntax:**  
+**Syntax:**
 ```bash
 export VERBOSE[=<boolean>] && make [options] [...] [arguments]
 make [options] VERBOSE[=<bool>]
@@ -99,78 +103,79 @@ make [options] VERBOSE[=<bool>]
 
 - Activate
 
-    1. Use `export` keyword
-        ```bash
-        export VERBOSE=true
-        ```
-
-    2. Place it as arguments
-        ```bash
-        make [options] VERBOSE=true
-        ```
-
-- Deactivate
+  1. Use `export` keyword
     ```bash
-    export VERBOSE=false
-    VERBOSE=false
+    export VERBOSE=true
     ```
 
-    > :bulb: **Tips:**
-    > You can do `VERBOSE=` to deactivate it, without using `export` and `value` anymore.  
-    > It because you have already export `VERBOSE` variable when you activate it, and `Make`  
-    > only checks value of `VERBOSE` variable when it's equivalents to `true`.
+  2. Place it as arguments
+    ```bash
+    make [options] VERBOSE=true
+    ```
+
+- Deactivate
+  ```bash
+  export VERBOSE=false
+  VERBOSE=false
+  ```
+
+  > :bulb: **Tips:**
+  > You can use `VERBOSE=` to deactivate it, without using `export` and specify `value` anymore.
+  > It because you have already export `VERBOSE` variable when you activate it, and `Make`
+  > only checks value of `VERBOSE` variable when it's equivalents to `true`.
 
 #### <a name="include-src_manual" /> Include the Source Files
 
-**Syntax:**  
+**Syntax:**
 ```bash
-make [options] INCLUDE-SRC[=<bool>]
+make [options] INCLUDE_SRC[=<bool>]
 ```
 
-The option to include source files while packaging using `make` has been added on [#38](https://github.com/mitsuki31/jmatrix/pull/38).  
-It has only 1 way to activate, and doesn't have option to deactivate it.
+This option is useful to generate a JAR file containing all source files. When using this option
+the build system will generated two JAR files, they are:
+- `jmatrix-<VERSION>.jar` (contains compiled source files `.class`)
+- `jmatrix-<VERSION>-sources.jar` (contains uncompiled source files `.java`)
 
 - Activate
 
-    ```bash
-    make [options] INCLUDE-SRC=true
-    ```
-    > Please note, this option only required by `package` rule, otherwise it just do nothing.  
-    > For example:  
-    > ```bash
-    > make compile package INCLUDE-SRC=true
-    > ```
-
-You can also combine the options and rules as long as you want, and as you doesn't put  
-the `clean`, `cleanbin`, or `package` rule when the program is uncompiled. For example:  
-```bash
-make compile package cleanbin check-verbose VERBOSE=true INCLUDE-SRC=true
-```
-
-> :warning: **Warning:** For Windows user, it may not works neither on [Powershell][pwsh-wiki] nor [Command Prompt][cmd-wiki], instead try using [Git Bash][git_bash].  
-> Default value of all options is `false` (deactivated).
+  ```bash
+  make [options] INCLUDE_SRC=true
+  ```
+  > This option was required only by `package` rule, it will be ignored for other rules.  
+  > For example:
+  > ```bash
+  > make package INCLUDE_SRC=true
+  > ```
 
 ---
+
+You can also combine the Make's rules along with the options as long as you want. For example:  
+```bash
+make check-verbose package cleanbin VERBOSE=true INCLUDE_SRC=true
+```
 
 
 ### <a name="maven-build" /> Build using Maven
 
 1. Compile all the source files
-    ```bash|cmd
+    ```bash
     mvn compile
     ```
-2. Packaging and archiving all class files to `jar` file
-    ```bash|cmd
+2. Packaging and archiving all generated class files to JAR file
+    ```bash
     mvn package
     ```
-3. Install as Maven local repository (Optional)
-    ```bash|cmd
+3. Install as Maven local repository (_Optional_)
+    ```bash
     mvn install
     ```
 
 #### <a name="include-src_manual-maven" /> Include the Source Files
 
-You can also include the source files on [Maven][maven] using `include-src` profile.
+This option is useful to generate a JAR file containing all source files. When using this option
+the build system will generated two JAR files, they are:
+- `jmatrix-<VERSION>.jar` (contains compiled source files `.class`)
+- `jmatrix-<VERSION>-sources.jar` (contains uncompiled source files `.java`)
 
 ```bash
 mvn package -P include-src
@@ -180,88 +185,84 @@ mvn package -P include-src
 
 It's very simple, the only need to do is:  
 - Compile the Program
-    ```bash
-    javac -cp <jar_file> MyProgram.java
-    ```
-    > Use `-cp` or `-classpath` switch to tell `javac` to compile the program with specific path to class files or `jar` file.
+  ```bash
+  javac -cp jmatrix.jar MyProgram.java
+  ```
+  Use `-cp` or `-classpath` switch to tell `javac` to compile the program with specific path to class files or JAR file.
 - Run the Program
-    ```bash
-    java -cp <jar_file>:. MyProgram
-    ```
-    > Use colon `:` after `jar` file name to tell `java` to include specific directory when searching for class files.  
-    > In the above code, the included directory is `.` *(current directory)*.  
-    > :grey_exclamation: **Note:** For Windows use semicolon `;` instead, and enclosed it with double quotes.
-    >
-    > <p>For example:</p>
-    >
-    > ```pwsh
-    > java -cp "<jar_file>;." MyProgram
-    > ```
-<br>
+  ```bash
+  java -cp jmatrix.jar:. MyProgram
+  ```
+  Use colon (`:`) after JAR file (or classes directory) name to tell `java` to include specific directory when searching for class files.
+  > For Windows users, you might need to use semicolon (`;`) instead and enclosed it with double quotes.
+  >
+  > For example:
+  >
+  > ```pwsh
+  > java -cp "<jar_file>;." MyProgram
+  > ```
 
-Example:
-- Create some program
-    > For example, the `MyProgram.java` is located in `test/` directory.  
-    > But your current directory is in parent directory of `test/` directory, also with the `jar` file.<br>
-    > ```
-    > .
-    > ├── test
-    > │     └── MyProgram.java
-    > └── jmatrix.jar
-    > ```
+Here's a detailed guide on how to use JAR file:
 
-    ```java
-    package test;
+- Create an example program  
+  Let's assume that the `MyProgram.java` file is located in `"test/"` directory.
+  But your current directory was in the parent directory of `"test/"` directory along with the JAR file.
+  ```console
+  .
+  ├── test
+  │     └── MyProgram.java
+  └── jmatrix.jar
+  ```
 
-    import com.mitsuki.jmatrix.Matrix;
+  ```java
+  // MyProgram.java
+  package test;
 
-    public class MyProgram
-    {
-        public static void main(String[] args) {
-            double[][] a = { {6, 7}, {1, 9}, {8, 0} };
+  import com.mitsuki.jmatrix.Matrix;
 
-            Matrix m = new Matrix(a);
-            m.display();
-        }
-    }
-    ```
+  public class MyProgram {
+      public static void main(String[] args) {
+          double[][] a = { {6, 7}, {1, 9}, {8, 0} };
+          Matrix m = new Matrix(a);
+          m.prettyDisplay();
+      }
+  }
+  ```
 
 - Compile the program
-    ```bash
-    javac -cp jmatrix.jar test/MyProgram.java
-    ```
+  ```bash
+  javac -cp jmatrix.jar test/MyProgram.java
+  ```
+
 - Run the program
-    * Linux/Unix
-        ```bash
-        java -cp jmatrix.jar:test/ MyProgram
-        ```
+  * UNIX
+    ```bash
+    java -cp jmatrix.jar:test/ MyProgram
+    ```
 
-    * Windows
-        ```pwsh
-        java -cp "jmatrix.jar;test\" MyProgram
-        ```
+  * Windows
+    ```pwsh
+    java -cp "jmatrix.jar;test\" MyProgram
+    ```
 
-    Or if you have declared `package test;` in `MyProgram.java`.  
-    > In code above the `package test;` has been declared, so the correct way is using code below to run the program.
-    * Linux/Unix
-        ```bash
-        java -cp jmatrix.jar:. test.MyProgram
-        ```
- 
-    * Windows
-        ```pwsh
-        java -cp "jmatrix.jar;." test.MyProgram
-        ```
-    <br>
+  In code above the `package test;` has been declared, so the correct way is using code below to run the program.
+  * UNIX
+    ```bash
+    java -cp jmatrix.jar:. test.MyProgram
+    ```
+
+  * Windows
+    ```pwsh
+    java -cp "jmatrix.jar;." test.MyProgram
+    ```
     
-    The program would print this output:
-    ```
-    [   [6.0, 7.0]
-        [1.0, 9.0]
-        [8.0, 0.0]   ]
-    ```
-
----
+  The output from the example above will looks like this:
+  ```console
+       [1]  [2]
+  [1]  6.0  7.0
+  [2]  1.0  9.0
+  [3]  8.0  0.0
+  ```
 
 ## See Also
 

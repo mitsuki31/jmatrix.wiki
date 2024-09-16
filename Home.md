@@ -144,7 +144,7 @@ For users who wish to customize **JMatrix** to support different [Java] versions
 >
 > - [Java] (minimum version 11, recommended 17)  
 > - [Python] (minimum version 3.7, recommended 3.11)  
-> - [Git Bash] (latest version when possible)  
+> - [Make] (latest version when possible)  
 > 
 > Currently we're having a problem with pre-build processes on Windows systems. It is recommended to use [Maven] instead if you're using Windows to build the project, ensuring better functionality.
 
